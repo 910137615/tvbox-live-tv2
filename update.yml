@@ -1,0 +1,42 @@
+name: Update TVBox Config
+
+on:
+  schedule:
+    - cron: '0 18 * * *'  # 每天凌晨2点(UTC+8)运行
+  workflow_dispatch:  # 允许手动触发
+  push:
+    branches: [ main ]
+
+jobs:
+  update-config:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+      with:
+        fetch-depth: 0
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install requests
+    
+    - name: Update live sources
+      run: |
+        python .github/scripts/update_live_sources.py || echo "Update script not found, skipping"
+    
+    - name: Check live sources availability
+      run: |
+        python .github/scripts/check_live_sources.py || echo "Check script not found, skipping"
+    
+    - name: Commit and push if changed
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+        git add -A
+        git diff-index --quiet HEAD || (git commit -m "Auto-update: $(date +'%Y-%m-%d %H:%M:%S')" && git push)

@@ -1,0 +1,110 @@
+{
+  "info": {
+    "id": "tvbox_live_tv",
+    "name": "TVBox看电视直播源",
+    "version": "1.0",
+    "author": "QClaw",
+    "description": "TVBox看电视和直播的配置源，包含视频源和电视直播源",
+    "homepage": "https://github.com/user/tvbox-live-tv",
+    "time": "2026-05-31"
+  },
+  "setting": {
+    "defaultSearch": "影视搜索",
+    "defaultSite": "主站",
+    "defaultWallpaper": "https://pic1.zhimg.com/v2-6b4b0a7a7a7a7a7a7a7a7a7a7a7a7a_r.jpg",
+    "sites": [
+      {
+        "name": "主站",
+        "url": "https://www.example.com/api/video",
+        "type": "normal",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1
+      }
+    ],
+    "lives": [
+      {
+        "name": "电视直播",
+        "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+        "type": "m3u",
+        "epg": "https://epg.112114.xyz",
+        "logo": "https://live.fanmingming.cn/tv/logo",
+        "catchup": "",
+        "timeout": 30,
+        "ua": "Mozilla/5.0",
+        "referer": ""
+      },
+      {
+        "name": "央视直播",
+        "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.m3u8",
+        "type": "m3u8",
+        "epg": "",
+        "logo": "",
+        "catchup": "",
+        "timeout": 30,
+        "ua": "",
+        "referer": ""
+      }
+    ],
+    "parsers": [
+      {
+        "name": "JSON解析",
+        "url": "https://www.example.com/parser.jar",
+        "type": "jar"
+      }
+    ],
+    "spider": "https://www.example.com/spider.jar",
+    "wallpaper": "https://pic1.zhimg.com/v2-6b4b0a7a7a7a7a7a7a7a7a7a7a7a7a_r.jpg",
+    "searchWords": ["最新电影", "热播剧", "综艺", "动漫"],
+    "searchables": [0, 1, 2, 3]
+  },
+  "rules": {
+    "video": [
+      {
+        "name": "主站解析",
+        "url": "https://www.example.com/api/video",
+        "type": "json",
+        "search": "/search?wd={{key}}",
+        "detail": "/detail?id={{id}}",
+        "play": "/play?id={{id}}&ep={{ep}}"
+      }
+    ],
+    "live": [
+      {
+        "name": "直播源1",
+        "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+        "type": "m3u",
+        "epg": "https://epg.112114.xyz",
+        "logo": "https://live.fanmingming.cn/tv/logo"
+      }
+    ]
+  },
+  "sites": [
+    {
+      "key": "main",
+      "name": "主站",
+      "url": "https://www.example.com/api/video",
+      "type": "normal",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://www.example.com/parser.jar",
+      "timeout": 30,
+      "ua": "Mozilla/5.0",
+      "referer": ""
+    }
+  ],
+  "lives": [
+    {
+      "name": "电视直播源",
+      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+      "type": "m3u",
+      "epg": "https://epg.112114.xyz",
+      "logo": "https://live.fanmingming.cn/tv/logo",
+      "catchup": "",
+      "timeout": 30,
+      "ua": "",
+      "referer": ""
+    }
+  ]
+}

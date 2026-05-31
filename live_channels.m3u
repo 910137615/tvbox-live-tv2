@@ -1,0 +1,79 @@
+# 电视直播源列表 - M3U格式
+
+# 央视频道
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV1.png" group-title="央视",CCTV-1 综合
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.m3u8
+
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV2.png" group-title="央视",CCTV-2 财经
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.m3u8
+
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV3.png" group-title="央视",CCTV-3 综艺
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.m3u8
+
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV4.png" group-title="央视",CCTV-4 中文国际
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.m3u8
+
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV5.png" group-title="央视",CCTV-5 体育
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.m3u8
+
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV6.png" group-title="央视",CCTV-6 电影
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.m3u8
+
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV7.png" group-title="央视",CCTV-7 军事农业
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.m3u8
+
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV8.png" group-title="央视",CCTV-8 电视剧
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.m3u8
+
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV9.png" group-title="央视",CCTV-9 记录
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.m3u8
+
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV10.png" group-title="央视",CCTV-10 科教
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.m3u8
+
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV11.png" group-title="央视",CCTV-11 戏曲
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.m3u8
+
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV12.png" group-title="央视",CCTV-12 社会与法
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.m3u8
+
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV13.png" group-title="央视",CCTV-13 新闻
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.m3u8
+
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV14.png" group-title="央视",CCTV-14 少儿
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.m3u8
+
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://live.fanmingming.cn/tv/logo/CCTV15.png" group-title="央视",CCTV-15 音乐
+https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.m3u8
+
+# 卫视频道
+#EXTINF:-1 tvg-id="HunanTV" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/HunanTV.png" group-title="卫视",湖南卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/HunanTV.m3u8
+
+#EXTINF:-1 tvg-id="ZhejiangTV" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/ZhejiangTV.png" group-title="卫视",浙江卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/ZhejiangTV.m3u8
+
+#EXTINF:-1 tvg-id="JiangsuTV" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/JiangsuTV.png" group-title="卫视",江苏卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/JiangsuTV.m3u8
+
+#EXTINF:-1 tvg-id="BeijingTV" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/BeijingTV.png" group-title="卫视",北京卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/BeijingTV.m3u8
+
+#EXTINF:-1 tvg-id="DongfangTV" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/DongfangTV.png" group-title="卫视",东方卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/DongfangTV.m3u8
+
+#EXTINF:-1 tvg-id="GuangdongTV" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/GuangdongTV.png" group-title="卫视",广东卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/GuangdongTV.m3u8
+
+#EXTINF:-1 tvg-id="ShenzhenTV" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/logo/ShenzhenTV.png" group-title="卫视",深圳卫视
+https://raw.githubusercontent.com/fanmingming/live/main/tv/ShenzhenTV.m3u8
+
+# 备份直播源 - IPv6源
+#EXTINF:-1 tvg-name="IPv6直播源-综合" group-title="备份源",IPv6直播源-综合
+https://live.fanmingming.cn/tv/m3u/ipv6.m3u
+
+#EXTINF:-1 tvg-name="IPv6直播源-CCTV" group-title="备份源",IPv6直播源-CCTV
+https://live.fanmingming.cn/tv/m3u/CCTV.m3u
+
+#EXTINF:-1 tvg-name="IPv6直播源-卫视" group-title="备份源",IPv6直播源-卫视
+https://live.fanmingming.cn/tv/m3u/WeiShi.m3u
